@@ -1,0 +1,14 @@
+use only one main() funnction for each program
+statements a line of code that  always end with ';'
+{} - define blocks of code 
+commments begins with '//'
+int is a variable declaration of type integer. It is not used in this program, so it can be removed to clean up the code.
+Declaration is a statement that introduces a new variable or function and specifies its type.
+initialisation 
+printf is a function from the stdio library that is used to print formatted output to the console.
+Constant Variable are in UPPER CASE, its value does not change 
+
+VARIBLE 
+-ONLY LETTERS, NUMBERS & UNDERSCORE
+-cannot start woth a NUMBERS
+-similar to python variables
